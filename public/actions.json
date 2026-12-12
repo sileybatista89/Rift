@@ -1,0 +1,8 @@
+{
+  "rules": [
+    {
+      "pathPattern": "/api/actions/brief",
+      "apiPath": "/api/actions/brief"
+    }
+  ]
+}
