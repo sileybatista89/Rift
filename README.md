@@ -3,6 +3,7 @@
 **Solana Launchpad Survival Observatory, DEX Rotation Study & Automated Market Data Studio.**
 
 **Live App:** https://rift-solana.netlify.app  
+**Demo Video (4K 60fps):** https://youtu.be/FaN2khMUpyw  
 **Embeddable Chart Widget:** https://rift-solana.netlify.app/embed  
 **Live Solana Action (Blink) Brief:** `https://rift-solana.netlify.app/api/actions/brief`
 
